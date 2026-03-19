@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Handler</title>
+  </head>
+  <body>
+    <h1 id="Page-title">Hello World</h1>
+    <button id="update-btn">Update Button</button>
+    <br />
+    <p id="login-info">No User</p>
+    <button id="login-btn">Log in</button>
+    <br />
+    <br />
+    <br />
+    <p id="Name">No Name</p>
+    <input id="input-type" type=  "text" placeholder="Your Name" />
+    <button id="btn-update">Update</button>
+
+    <script>
+    document.getElementById('btn-update').addEventListener('click', function(){
+        const input = document.getElementById('input-type')
+        const name = input.value
+        
+        const paragraph = document.getElementById('Name')
+        paragraph.innerText = name
+    })
+    </script>
+    <script src="js/handler.js"></script>
+  </body>
+</html>

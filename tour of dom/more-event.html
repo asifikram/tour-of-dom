@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn-mouse">Micky Mouse Minnie</button>
+    <input id="Input-Name" placeholder="Your Name" type="text">
+    <input id="Input-Email" placeholder="Your Email" type="text">
+    <script>
+        // document.getElementById('btn-mouse').addEventListener('mouseenter',function(){
+        //     console.log('btn reggerd')
+        // })
+        // document.getElementById('btn-mouse').addEventListener('mousemove',function(){
+        //     console.log('btn reggerd')
+        // })
+        // document.getElementById('btn-mouse').addEventListener('mouseout',function(){
+        //     console.log('btn reggerd')
+        // })
+
+        // document.getElementById('Input-Name')
+        // .addEventListener('focus', function(){
+        //     console.log('user about to write name')
+        // })
+        // document.getElementById('Input-Email')
+        // .addEventListener('focus', function(){
+        //     console.log('user about to write Email')
+        // })
+        // document.getElementById('Input-Name')
+        // .addEventListener('blur', function(){
+        //     console.log('user done with name')
+        // })
+        // document.getElementById('Input-Email')
+        // .addEventListener('blur', function(){
+        //     console.log('user done with Email') 
+        // })
+       
+        // document.getElementById('Input-Name').addEventListener('keydown', function(event){
+        //     console.log('typing', event.target.value)
+        // })
+        document.getElementById('Input-Name').addEventListener('keyup', function(event){
+            console.log('typing', event.target.value)
+        })
+    </script>
+</body>
+</html>

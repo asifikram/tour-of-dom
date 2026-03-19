@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Bubble</title>
+    <style>
+        body{
+            border: 2px solid red;
+            margin: 2px;
+        }
+        section{
+            border: 2px solid green;
+            margin: 2px;
+        }
+        ul{
+            border: 2px solid blue;
+            margin: 2px;
+        }
+        li{
+            border: 2px solid brown;
+            margin: 2px;
+        }
+    </style>
+</head>
+<body id="bubble-body">
+    <h1>Explore Event Buble</h1>
+    <section id="list-section">
+        <h3>List of things</h3>
+        <ol id="list-item">
+            <li id="item-1">Lorem, ipsum.</li>
+            <li id="item-2">Sed, esse.</li>
+            <li id="item-3">Molestiae, eligendi.</li>
+            <li id="item-4">Facere, illo?</li>
+            <li id="item-5">Deleniti, aut?</li>
+            <li id="item-6">Harum, omnis.</li>
+        </ol>
+    </section>
+    <script>
+        document.getElementById('item-2').addEventListener('click', function(event){
+            console.log('item-2 clicked')
+            event.stopImmediatePropagation()
+        })
+        document.getElementById('item-2').addEventListener('click', function(event){
+            console.log('item-3 clicked')
+            
+        })
+        document.getElementById('item-2').addEventListener('click', function(event){
+            console.log('item-4 clicked')
+            
+        })
+        document.getElementById('list-item').addEventListener('click', function(){
+            console.log('list-item clicked')
+        })
+        document.getElementById('list-section').addEventListener('click', function(){
+            console.log('list-section clicked')
+        })
+        document.getElementById('bubble-body').addEventListener('click', function(){
+            console.log('bubble-body clicked')
+        })
+    </script>
+</body>
+</html>

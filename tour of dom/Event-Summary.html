@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom event summmar</title>
+</head>
+<body>
+    <h1>dom events summary</h1>
+    <input id="name-input" type="text" placeholder="Your Name">
+    <button onclick="addname()">Add Name</button>
+    <button id="add-btn">Add Name 2</button>
+    <div id="name-container">
+
+
+    </div>
+    <script>
+        function addname(){
+         const nameInput = document.getElementById('name-input')
+         const text = nameInput.value
+         
+       const nameContainer =  document.getElementById('name-container')
+       const p = document.createElement('p')
+        p.innerText = text
+
+         nameContainer.appendChild(p)
+        nameInput.value = ''
+
+        }
+
+        document.getElementById('add-btn').addEventListener('click', function(){
+            const nameInput = document.getElementById('name-input')
+            const value = nameInput.value
+            
+            const nameContainer = document.getElementById('name-container')
+            const p = document.createElement('p')
+            p.innerText = value
+
+            nameContainer.appendChild(p)
+
+            nameInput.value = ''
+
+
+        })
+    </script>
+</body>
+</html>
